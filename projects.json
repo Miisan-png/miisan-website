@@ -1,0 +1,14 @@
+[
+    {
+        "folder": "LoveDialogue",
+        "title": "Love-Dialogue",
+        "description": "A dialogue system for LÖVE2D",
+        "tags": ["love2d", "lua"],
+        "year": "2024",
+        "link": "https://github.com/Miisan-png/LoveDialogue",
+        "size": [4, 2],
+        "position": [0, 0],
+        "rotation": 0,
+        "color": "#d96666"
+    }
+]
