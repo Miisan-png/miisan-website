@@ -6,6 +6,7 @@
         "tags": ["love2d", "lua"],
         "year": "2024",
         "link": "https://github.com/Miisan-png/LoveDialogue",
+        "images": ["preview.png", "script_showcase.png"],
         "size": [4, 2],
         "position": [0, 0],
         "rotation": 0,

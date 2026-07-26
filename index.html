@@ -6,30 +6,64 @@
     <title>miisan</title>
     <link rel="stylesheet" href="src/visuals.css">
     <link rel="stylesheet" href="src/effects.css">
+    <link rel="stylesheet" href="src/gallery.css">
+    <link rel="stylesheet" href="src/about.css">
     <script src="src/main.js" defer></script>
+    <script src="src/categories.js" defer></script>
+    <script src="src/art.js" defer></script>
 </head>
 <body>
     <canvas id="particles"></canvas>
     <main>
-        <h1><span>m</span><span>i</span><span>i</span><span>s</span><span>a</span><span>n</span><span>.</span></h1>
-        <nav class="icons">
-            <a href="https://github.com/Miisan-png" target="_blank" rel="noopener noreferrer">
-                <img src="assets/icons/github.png" alt="GitHub">
-            </a>
-            <a href="https://miisan.itch.io/" target="_blank" rel="noopener noreferrer">
-                <img src="assets/icons/itchio.png" alt="itch.io">
-            </a>
-            <a href="https://miisan.artstation.com/projects" target="_blank" rel="noopener noreferrer">
-                <img src="assets/icons/artstation.png" alt="ArtStation">
-            </a>
-            <a href="https://www.instagram.com/mii_misan?igsh=MW9sMjZ3NTd1aDlqZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
-                <img src="assets/icons/insta.png" alt="Instagram">
-            </a>
-            <a href="mailto:azarmisan@gmail.com">
-                <img src="assets/icons/email.png" alt="Email">
-            </a>
+        <nav class="categories">
+            <button class="category-btn active" type="button" data-category="home">home</button>
+            <button class="category-btn" type="button" data-category="art">art</button>
         </nav>
-        <p class="tagline">hi i am miisan, and i make games, game engines, pixel art, and occasionally things that work</p>
+
+        <div class="content" data-category="home">
+            <h1><span>m</span><span>i</span><span>i</span><span>s</span><span>a</span><span>n</span><span>.</span></h1>
+            <p class="tagline">hi i am miisan, and i make games, game engines, pixel art, and occasionally things that work</p>
+            <p class="about">i build games and custom game engines, and i draw pixel art. right now i'm working on a custom animation engine &mdash; C++ at the core, Lua for scripting &mdash; and posting the juicy game-feel bits as i go.</p>
+
+            <div class="stack">
+                <span class="chip">C++</span>
+                <span class="chip">Lua</span>
+                <span class="chip">L&Ouml;VE2D</span>
+                <span class="chip">game engines</span>
+                <span class="chip">game feel</span>
+                <span class="chip">pixel art</span>
+            </div>
+
+            <nav class="icons">
+                <a href="https://github.com/Miisan-png" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/github.png" alt="GitHub">
+                </a>
+                <a href="https://miisan.itch.io/" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/itchio.png" alt="itch.io">
+                </a>
+                <a href="https://miisan.artstation.com/projects" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/artstation.png" alt="ArtStation">
+                </a>
+                <a href="https://www.instagram.com/mii_misan?igsh=MW9sMjZ3NTd1aDlqZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/icons/insta.png" alt="Instagram">
+                </a>
+                <a href="mailto:azarmisan@gmail.com">
+                    <img src="assets/icons/email.png" alt="Email">
+                </a>
+            </nav>
+
+            <div class="follow-cta">
+                <p class="follow-text">i make content about game feel &amp; game dev &mdash; follow along</p>
+                <div class="follow-links">
+                    <a class="follow-btn" href="https://www.instagram.com/mii_misan?igsh=MW9sMjZ3NTd1aDlqZw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer">instagram</a>
+                    <a class="follow-btn" href="https://www.youtube.com/@miisanc" target="_blank" rel="noopener noreferrer">&#9654; youtube</a>
+                </div>
+            </div>
+
+            <p class="freelance">open for freelance &amp; commissions &mdash; <a href="mailto:azarmisan@gmail.com">get in touch</a></p>
+        </div>
+
+        <div class="content" data-category="art" hidden></div>
     </main>
 </body>
 </html>
